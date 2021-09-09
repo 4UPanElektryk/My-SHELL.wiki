@@ -3,8 +3,6 @@
 ## **edit** & **note** & **notepad**
 ##  **clear**
 ##  **user**
-***
-
 * **-list**
 * **-login**
 * **-login  -id**
